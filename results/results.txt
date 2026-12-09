@@ -1,1 +1,5 @@
-
+This directory will be populated by the output results and have the following structure:
+results/             
+│   ├── figures/         MRI-related figures, one folder per series
+│   ├── tables/          all tabular and textual output
+│   └── plots/           graphs and plots
