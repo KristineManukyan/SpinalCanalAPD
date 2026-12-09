@@ -8,7 +8,7 @@ from scripts.geometry import (BOUNDARY_VALUE, EIGHT_NEIGHBOURS, boundary_points,
 METHODS = ["HZ", "CN", "DP", "IC", "WD", "CC"]
 METHOD_NAMES = {
     "HZ": "Horizontal chord", 
-    "CN": "Centreline-normal chord", 
+    "CN": "Centerline-normal chord", 
     "DP": "Disc-parallel chord",
     "IC": "Inscribed circle", 
     "WD": "Wall distance", 

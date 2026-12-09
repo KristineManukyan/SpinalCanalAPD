@@ -8,7 +8,7 @@ STEP_MM = 0.05                 # step when walking along a measurement line
 MAX_SEARCH_MM = 40.0           # how far the boundary is searched on each side of the level point
 BOUNDARY_VALUE = 0.5           # value of the interpolated mask on the canal boundary
 MAX_POINT_MOVE_MM = 3.0        # a level point just outside the mask may be moved this far onto it
-CENTRELINE_SIGMA_MM = 1.0      # allowed RMS distance of the smoothed centerline from the row centers
+CENTERLINE_SIGMA_MM = 1.0      # allowed RMS distance of the smoothed centerline from the row centers
 EIGHT_NEIGHBOURS = np.ones((3, 3))
 
 
@@ -96,7 +96,7 @@ def chord(canal_part, point_mm, direction, spacing, max_search_mm=MAX_SEARCH_MM)
     return succeeded(forward + backward, end_backward, end_forward)
 
 
-def centerline(canal_part, spacing, sigma_mm=CENTRELINE_SIGMA_MM):
+def centerline(canal_part, spacing, sigma_mm=CENTERLINE_SIGMA_MM):
     rows = np.nonzero(canal_part.any(axis=0))[0]
     if len(rows) < 6 or (rows[-1] - rows[0]) * spacing[1] < 10.0:
         return None, "canal on the slice shorter than 10 mm"
