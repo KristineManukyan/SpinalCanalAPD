@@ -1,0 +1,5 @@
+This directory will contain the dataset, including the images and masks, and the radiologist annotations, and have the following structure:
+data/
+│   ├── annotations.csv
+│   ├── images/          SPIDER T1 images
+│   └── masks/           SPIDER masks, corresponding to the images
